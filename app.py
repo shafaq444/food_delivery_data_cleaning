@@ -376,17 +376,4 @@ with tab_visuals:
     st.markdown('<div class="section-heading">Order Value vs. Delivery Latency Correlation</div>', unsafe_allow_html=True)
 
     # Graph C: Scatterplot with hue='City'
-# Graph C: Scatterplot with hue='City'
-import seaborn as sns
-
-fig_c, ax_c = plt.subplots(figsize=(8, 5))
-sns.scatterplot(
-    data=df,
-    x='Order_Value',
-    y='Delivery_Latency',
-    hue='City',
-    alpha=0.7,
-    ax=ax_c,
-)
-ax_c.set_title('Order Value vs. Delivery Latency by City')
-st.pyplot(fig_c)
+         fig_c, ax_
