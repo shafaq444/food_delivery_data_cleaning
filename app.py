@@ -376,4 +376,4 @@ with tab_visuals:
     st.markdown('<div class="section-heading">Order Value vs. Delivery Latency Correlation</div>', unsafe_allow_html=True)
 
     # Graph C: Scatterplot with hue='City'
-    fig_c, ax_
+    fig_c, ax_c = plt.subplots()
