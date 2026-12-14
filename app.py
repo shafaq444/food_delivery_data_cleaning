@@ -260,11 +260,11 @@ st.markdown("### Filter Scope")
 cities = sorted(clean_df["City"].unique().tolist())
 selected_cities = st.multiselect("Select Cities", options=cities, default=cities)
 
-    slots = sorted(clean_df["Time_Slot"].unique().tolist())
-    selected_slots = st.multiselect("Select Time Slots", options=slots, default=slots)
+slots = sorted(clean_df["Time_Slot"].unique().tolist())
+selected_slots = st.multiselect("Select Time Slots", options=slots, default=slots)
 
-    statuses = sorted(clean_df["Status"].unique().tolist())
-    selected_statuses = st.multiselect("Select Order Status", options=statuses, default=statuses)
+statuses = sorted(clean_df["Status"].unique().tolist())
+selected_statuses = st.multiselect("Select Order Status", options=statuses, default=statuses)
 
     st.markdown("---")
     st.markdown("### SLA Thresholds")
