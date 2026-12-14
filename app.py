@@ -244,10 +244,10 @@ with st.sidebar:
 uploaded_file = st.file_uploader("Upload Order Dataset (CSV)", type=["csv"])
 default_path = "cleaned_data.csv"
 
-    data_source = None
-    if uploaded_file is not None:
+data_source = None
+if uploaded_file is not None:
         data_source = uploaded_file
-    elif os.path.exists(default_path):
+elif os.path.exists(default_path):
         data_source = default_path
 
     if data_source is None:
