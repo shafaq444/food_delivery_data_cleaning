@@ -250,7 +250,7 @@ if uploaded_file is not None:
 elif os.path.exists(default_path):
         data_source = default_path
 
-    if data_source is None:
+if data_source is None:
         st.error("Dataset not found at /content/food_delivery_orders.csv. Please upload a CSV file above.")
         st.stop()
 
