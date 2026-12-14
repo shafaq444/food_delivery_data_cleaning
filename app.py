@@ -254,7 +254,7 @@ if data_source is None:
         st.error("Dataset not found at /content/food_delivery_orders.csv. Please upload a CSV file above.")
         st.stop()
 
-    clean_df, audit = load_and_clean_data(data_source)
+clean_df, audit = load_and_clean_data(data_source)
 
     st.markdown("### Filter Scope")
     cities = sorted(clean_df["City"].unique().tolist())
