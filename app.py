@@ -241,8 +241,8 @@ with st.sidebar:
     st.caption("Logistics Intelligence & Order Audit Suite")
     st.markdown("---")
 
-    uploaded_file = st.file_uploader("Upload Order Dataset (CSV)", type=["csv"])
-    default_path = "/content/food_delivery_orders.csv"
+uploaded_file = st.file_uploader("Upload Order Dataset (CSV)", type=["csv"])
+default_path = "cleaned_data.csv"
 
     data_source = None
     if uploaded_file is not None:
