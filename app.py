@@ -266,10 +266,10 @@ selected_slots = st.multiselect("Select Time Slots", options=slots, default=slot
 statuses = sorted(clean_df["Status"].unique().tolist())
 selected_statuses = st.multiselect("Select Order Status", options=statuses, default=statuses)
 
-    st.markdown("---")
-    st.markdown("### SLA Thresholds")
-    delay_threshold = st.slider("Slow Delivery Threshold (Mins)", min_value=30, max_value=90, value=50, step=5)
-    budget_threshold = st.slider("Budget Order Cap (PKR)", min_value=800, max_value=4000, value=1600, step=100)
+st.markdown("---")
+st.markdown("### SLA Thresholds")
+delay_threshold = st.slider("Slow Delivery Threshold (Mins)", min_value=30, max_value=90, value=50, step=5)
+budget_threshold = st.slider("Budget Order Cap (PKR)", min_value=800, max_value=4000, value=1600, step=100)
 
 # Apply sidebar filters
 filtered_df = clean_df[
