@@ -256,9 +256,9 @@ if data_source is None:
 
 clean_df, audit = load_and_clean_data(data_source)
 
-    st.markdown("### Filter Scope")
-    cities = sorted(clean_df["City"].unique().tolist())
-    selected_cities = st.multiselect("Select Cities", options=cities, default=cities)
+st.markdown("### Filter Scope")
+cities = sorted(clean_df["City"].unique().tolist())
+selected_cities = st.multiselect("Select Cities", options=cities, default=cities)
 
     slots = sorted(clean_df["Time_Slot"].unique().tolist())
     selected_slots = st.multiselect("Select Time Slots", options=slots, default=slots)
